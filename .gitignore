@@ -4,3 +4,4 @@ report.pdf
 env/*
 */__pycache__/*
 *.pyc
+report.docx
