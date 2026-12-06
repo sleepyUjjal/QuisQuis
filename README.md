@@ -1,4 +1,4 @@
-# Quisquis (`qq`) — Anonymous Cryptocurrency Protocol Implementation
+# Quisquis — Anonymous Cryptocurrency Protocol Implementation
 
 Complete Python implementation of **Quisquis** based on Fauzi, Meiklejohn, Mercer, and Orlandi (*ASIACRYPT 2019* — [Quisquis.pdf](Quisquis.pdf)).
 
