@@ -1,3 +1,6 @@
 QuisQuisReport.pdf
 QuisQuis.pdf
 report.pdf
+env/*
+*/__pycache__/*
+*.pyc
